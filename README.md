@@ -21,6 +21,7 @@ Certificate** on Coursera. This repo is meant to help me revise quickly, track p
 - Job-readiness (portfolio, resume, interview prep)
 
 ## Handwritten Notes
+[📄Notes.pdf](Coursera%20Google%20Cybersecurity%20_compressed.pdf)
 
 
 ## Hands-on Labs from Google Cybersecurity Certificate
